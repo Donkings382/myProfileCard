@@ -65,9 +65,9 @@ describe('ProfileCard', () => {
     });
 
     test('avatar has alt attribute', () => {
-      render(<ProfileCard name="John Doe" />);
+      render(<ProfileCard name="Don kings Ize-iyamu" />);
       const avatar = screen.getByTestId('test-user-avatar');
-      expect(avatar).toHaveAttribute('alt', 'Profile photo of John Doe');
+      expect(avatar).toHaveAttribute('alt', 'Profile photo of Don kings Ize-iyamu');
     });
 
     test('renders the social links container with correct data-testid', () => {
@@ -79,9 +79,9 @@ describe('ProfileCard', () => {
 
     test('renders individual social links with correct data-testid format', () => {
       const socialLinks = [
-        { network: 'twitter', url: 'https://twitter.com/test', label: 'Twitter' },
-        { network: 'github', url: 'https://github.com/test', label: 'GitHub' },
-        { network: 'linkedin', url: 'https://linkedin.com/in/test', label: 'LinkedIn' }
+        { network: 'twitter', url: 'https://twitter.com/donk4692', label: 'Twitter' },
+        { network: 'github', url: 'https://github.com/Donkings382', label: 'GitHub' },
+        { network: 'linkedin', url: 'https://linkedin.com/in/donkings-ize-iyamu-59b205372', label: 'LinkedIn' }
       ];
       render(<ProfileCard socialLinks={socialLinks} />);
       
@@ -92,12 +92,12 @@ describe('ProfileCard', () => {
 
     test('social links have correct href attributes', () => {
       const socialLinks = [
-        { network: 'twitter', url: 'https://twitter.com/test', label: 'Twitter' }
+        { network: 'twitter', url: 'https://twitter.com/donk4692', label: 'Twitter' }
       ];
       render(<ProfileCard socialLinks={socialLinks} />);
       
       const twitterLink = screen.getByTestId('test-user-social-twitter');
-      expect(twitterLink).toHaveAttribute('href', 'https://twitter.com/test');
+      expect(twitterLink).toHaveAttribute('href', 'https://twitter.com/donk4692');
     });
 
     test('social links open in new tab with rel attribute', () => {
@@ -273,7 +273,7 @@ describe('ProfileCard', () => {
     test('renders with default props when none provided', () => {
       render(<ProfileCard />);
       
-      expect(screen.getByTestId('test-user-name')).toHaveTextContent('John Doe');
+      expect(screen.getByTestId('test-user-name')).toHaveTextContent('Don kings Ize-iyamu');
       expect(screen.getByTestId('test-user-bio')).toBeInTheDocument();
       expect(screen.getByTestId('test-user-avatar')).toBeInTheDocument();
       expect(screen.getByTestId('test-user-social-links')).toBeInTheDocument();
